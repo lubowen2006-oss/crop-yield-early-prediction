@@ -1,0 +1,35 @@
+# --- data (never committed: tens of GB, license-bound) ---
+data/
+*.npz
+*.npy
+*.h5
+*.tif
+*.tiff
+*.csv
+
+# --- generated artefacts ---
+output/
+temp/
+!1_prep/meta/*.csv
+!docs/**/*.md
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# --- editors / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- checkpoints ---
+*.pt
+*.pth
+*.ckpt
